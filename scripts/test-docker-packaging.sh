@@ -38,7 +38,7 @@ if grep -Eqi '(^|[/:_-])latest([[:space:]/:@_-]|$)' Dockerfile; then
   fail "Dockerfile must not use floating latest assets or base images"
 fi
 require_text Dockerfile '# syntax=docker/dockerfile:1.7.0@sha256:dbbd5e059e8a07ff7ea6233b213b36aa516b4c53c645f1817a4dd18b83cbea56'
-require_text Dockerfile 'ARG GO_IMAGE=golang:1.26.11-bookworm@sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0'
+require_text Dockerfile 'ARG GO_IMAGE=golang:1.26.12-bookworm@sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff'
 require_text Dockerfile 'ARG DEBIAN_IMAGE=debian:bookworm-slim@sha256:7b140f374b289a7c2befc338f42ebe6441b7ea838a042bbd5acbfca6ec875818'
 require_text Dockerfile 'COPY release/runtime-assets.lock.json /runtime-assets.lock.json'
 require_text Dockerfile 'release-tool materialize'

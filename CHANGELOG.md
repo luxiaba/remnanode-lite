@@ -6,6 +6,23 @@ This file follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and f
 
 ## [Unreleased]
 
+### Security
+
+- Upgrade the Go toolchain and SHA-pinned Docker builder from `1.26.11` to
+  `1.26.12` for GO-2026-7051 (excessive CPU consumption in IDNA processing)
+  and GO-2026-7052 (`net/http/httputil` ReverseProxy excessive CPU usage when
+  forwarding many trailers). Both were reachable through the Node's HTTP
+  client paths; `govulncheck` reports no remaining vulnerabilities.
+
+### Changed
+
+- Update `golang.org/x/net` to 0.65.0, `golang.org/x/sys` to 0.51.0,
+  `golang.org/x/term` to 0.49.0, `golang.org/x/text` to 0.45.0, and
+  `google.golang.org/grpc` to 1.85.1.
+- Update `klauspost/compress` to 1.20.5 and `andybalholm/brotli` to 1.3.0.
+- Update `actions/setup-go` to 7.1.0 and `softprops/action-gh-release` to
+  3.0.5.
+
 ## [3.4.6] - 2026-11-15
 
 Align with official Node `3.4.6` at
