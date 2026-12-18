@@ -1,4 +1,4 @@
-<!-- translation: locale=zh-CN; source=docs/development/roadmap.md; source-sha256=1dd2dbe2302d76766a6f11cf0da7e403ed4cd75eeeaf08272828dd8f2e9d2316 -->
+<!-- translation: locale=zh-CN; source=docs/development/roadmap.md; source-sha256=00ce42790144403abdc6e815f4be1f56f1faf8cc770684dc1f004c998e9c2efc -->
 # Remnanode Lite 路线图
 
 > 这是中文译文；路线和状态以[英文原文](../../../development/roadmap.md)为准。
